@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Absztrakt Algebra</title>
+    <style>
+        body { background: #000; color: #fff; font-family: -apple-system, sans-serif; padding: 12px; line-height: 1.4; }
+        .section { border-left: 4px solid #5AC8FA; padding-left: 10px; margin-bottom: 25px; }
+        h1 { color: #FF9500; font-size: 22px; text-align: center; border-bottom: 1px solid #333; padding-bottom: 8px; }
+        h2 { color: #30D158; font-size: 19px; margin: 15px 0 5px 0; text-transform: uppercase; }
+        .card { background: #1C1C1E; border-radius: 12px; padding: 12px; margin: 8px 0; border: 1px solid #333; }
+        .formula { color: #FF3B30; font-weight: bold; background: #2C2C2E; padding: 6px; border-radius: 6px; display: block; margin: 8px 0; text-align: center; font-size: 18px; border: 1px solid #444; word-break: break-all; }
+        ul { padding-left: 18px; margin: 8px 0; }
+        li { margin-bottom: 10px; font-size: 16px; }
+        b { color: #FFCC00; }
+    </style>
+</head>
+<body>
+
+    <h1>Absztrakt Algebra</h1>
+
+    <div class="section">
+        <h2>1. Műveletek és Algebrák</h2>
+        <div class="card">
+            <ul>
+                <li><b>Művelet:</b> Egy halmaz elemeihez ugyanazon halmaz egy elemét rendeli[cite: 642].</li>
+                <li><b>Algebra:</b> (A, F) pár, ahol A egy halmaz, F pedig a rajta értelmezett műveletek halmaza[cite: 658].</li>
+                <li><b>Asszociativitás:</b> <br><span class="formula">(a ∘ b) ∘ c = a ∘ (b ∘ c)</span> [cite: 727]</li>
+                <li><b>Kommutativitás:</b> <br><span class="formula)a ∘ b = b ∘ a</span> [cite: 754]</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2. Félcsoport és Csoport</h2>
+        <div class="card">
+            <ul>
+                <li><b>Félcsoport:</b> Asszociatív műveletet tartalmazó algebra[cite: 785].</li>
+                <li><b>Egységelem (e):</b> <br><span class="formula">a ∘ e = e ∘ a = a</span> <br>Ha létezik, egyértelmű[cite: 830, 885].</li>
+                <li><b>Zéruselem (z):</b> <br><span class="formula">a ∘ z = z ∘ a = z</span> <br>Ha létezik, egyértelmű[cite: 900, 944].</li>
+                <li><b>Inverz (a⁻¹):</b> Olyan b elem, amelyre: <br><span class="formula">a ∘ b = b ∘ a = e</span>[cite: 988, 989].</li>
+                <li><b>Csoport:</b> Egységelemes félcsoport, ahol minden elemnek van inverze[cite: 1078].</li>
+                <li><b>Abel-csoport:</b> Kommutatív csoport[cite: 1079].</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>3. Gyűrű és Test</h2>
+        <div class="card">
+            <ul>
+                <li><b>Disztributivitás:</b> A szorzás felbontható az összeadásra nézve[cite: 1109, 1110].</li>
+                <li><b>Gyűrű:</b> (A, +, ·) struktúra, ahol az összeadásra Abel-csoport, a szorzásra félcsoport, és teljesül a disztributivitás [cite: 1136-1142].</li>
+                <li><b>Test:</b> Kommutatív gyűrű, ahol a 0-tól különböző elemek a szorzásra nézve Abel-csoportot alkotnak[cite: 1177].</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>4. Leképezések</h2>
+        <div class="card">
+                        <ul>
+                <li><b>Homomorfizmus:</b> Művelettartó leképezés: <br><span class="formula">φ(a ∘ b) = φ(a) * φ(b)</span>[cite: 1269, 1270].</li>
+                <li><b>Izomorfizmus:</b> Bijektív homomorfizmus[cite: 1273].</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>5. Részcsoportok és Rend</h2>
+        <div class="card">
+            <ul>
+                <li><b>Részcsoport:</b> Egy csoport olyan részhalmaza, amely önmagában is csoport[cite: 1349].</li>
+                <li><b>Ciklikus csoport:</b> Egyetlen elem (generátor) hatványaiból áll[cite: 1400].</li>
+                <li><b>Elem rendje:</b> A legkisebb pozitív k, amelyre aᵏ = e[cite: 1412].</li>
+                <li><b>Csoport rendje:</b> A csoport elemszáma (|G|)[cite: 1443].</li>
+                <li><b>Lagrange-tétel:</b> Részcsoport rendje osztója a csoport rendjének[cite: 1467].</li>
+            </ul>
+        </div>
+    </div>
+
+    <p style="text-align:center; font-size:10px; color:#666;">Forrás: ILA8 - Absztrakt algebra (Hartung Ferenc, 2025)</p>
+    <div style="height: 60px;"></div>
+
+</body>
+</html>
